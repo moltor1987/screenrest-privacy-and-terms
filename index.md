@@ -1,5 +1,5 @@
 # ScreenRest – Privacy Policy & Terms of Use
-_Last updated: 2026_
+_Last updated: December 12, 2026_
 
 ---
 
@@ -29,18 +29,26 @@ ScreenRest does not collect:
 - crash logs  
 - advertising data  
 
+ScreenRest reads app usage information (for example, how long an app has been used today) only on your device, to enforce the limits you set. This information is never stored outside your device or transmitted anywhere.
+
 We do not use external servers, cloud storage, or third‑party analytics.
 
 ## Permissions
 ScreenRest uses certain Android permissions to provide its features:
 
-- **Usage Access:** to detect when selected apps are opened  
-- **Notification Access:** to observe background app launches  
+- **Usage Access:** to detect which app is open and measure usage time against your limits (processed on-device only)  
+- **Notification Access:** used only as a signal to re-check blocking rules when apps become active in the background. ScreenRest does not read, store, or transmit the content of your notifications.  
 - **Display Over Other Apps:** to show block screens and filters  
 - **Precise Scheduling:** to activate blocks and filters at exact times  
 - **Accessibility Service:** to apply filters on the lock screen and in restricted areas. ScreenRest uses the Android Accessibility Service API strictly on-device to draw eye-comfort screen filters over the lock screen and system windows. We do not use this service to log keystrokes, capture sensitive personal content, or bypass user privacy controls.
 
 These permissions are used only for the features described and never for data collection.
+
+## Payments
+Subscriptions are purchased and processed entirely by Google Play. ScreenRest never receives or stores your payment details. Google's handling of payment data is governed by the Google Privacy Policy.
+
+## Data Deletion
+ScreenRest does not operate any remote servers. All app settings are stored on your device, and uninstalling ScreenRest deletes all local app data (subject to Android's own device backup settings, if enabled).
 
 ## Children’s Privacy
 ScreenRest does not collect any personal information and can be used by all ages.  
@@ -86,7 +94,11 @@ Subscription terms and pricing are shown inside the app and on the Play Store li
 
 You can manage or cancel your subscription at any time by navigating to your Google Play Store account settings under Payments and subscriptions.
 
-Refunds and cancellations are handled directly by Google Play according to their policies.  
+Purchases, renewals, and cancellations are processed by Google Play. ScreenRest relies on Google Play to confirm your subscription status; in rare cases (for example, network problems, Google Play service issues, or device restrictions) activation of paid features may be delayed or a subscription may not be recognized immediately. If this happens, restarting the app or checking your Google Play subscription usually resolves it. If not, contact us.
+
+Cancelling your subscription through Google Play always stops future charges, regardless of whether ScreenRest is installed or working.
+
+Refunds are handled directly by Google Play according to their policies.  
 ScreenRest does not process refunds manually.
 
 ---
@@ -113,9 +125,12 @@ We cannot guarantee:
 - filter compatibility with all apps  
 - uninterrupted functionality after OS updates  
 
+## Languages
+ScreenRest and these documents may be available in several languages. Translations are provided for convenience and may contain inaccuracies. If there is any difference between a translation and the English version, the English version applies.
+
 ## Changes to These Terms
 We may update these Terms when features change.  
-Updates will be published on this page.
+Updates will be published on this page. The current version of this Privacy Policy and Terms of Use is always available via the ScreenRest listing on Google Play.
 
 ## Contact
 For questions about these Terms, contact:  
